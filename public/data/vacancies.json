@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1",
+    "title": "Automonteur",
+    "company": "Auto Garage Rotterdam",
+    "location": "Rotterdam",
+    "province": "Zuid-Holland",
+    "employmentType": "Fulltime",
+    "category": "Werkplaats",
+    "salary": "€2500 - €3500",
+    "description": "Wij zijn op zoek naar een ervaren automonteur voor onze moderne werkplaats in Rotterdam. Je bent verantwoordelijk voor het onderhoud en de reparatie van diverse automerken.\n\nWat we bieden:\n- Een marktconform salaris\n- 25 vakantiedagen\n- Doorgroeimogelijkheden\n- Modern gereedschap\n\nWat we vragen:\n- MBO niveau 3 of 4 diploma\n- Minimaal 2 jaar ervaring\n- Rijbewijs B",
+    "contactEmail": "jobs@autogarage.nl",
+    "publishedAt": "2025-01-15"
+  },
+  {
+    "id": "2",
+    "title": "Verkoper Personenauto's",
+    "company": "Auto Plaza Amsterdam",
+    "location": "Amsterdam",
+    "province": "Noord-Holland",
+    "employmentType": "Fulltime",
+    "category": "Verkoop",
+    "salary": "€2800 - €4000",
+    "description": "Ben jij commercieel sterk en heb je passie voor auto's? Dan zijn wij op zoek naar jou!\n\nWat we bieden:\n- Aantrekkelijk salaris met bonusregeling\n- Lease-auto van de zaak\n- Opleidingsmogelijkheden\n- Gezellig team\n\nWat we vragen:\n- MBO+ denkniveau\n- Commerciële ervaring\n- Goede communicatieve vaardigheden",
+    "contactEmail": "hr@autoplaza.nl",
+    "publishedAt": "2025-01-20"
+  },
+  {
+    "id": "3",
+    "title": "Schadehersteller",
+    "company": "Schade Service Utrecht",
+    "location": "Utrecht",
+    "province": "Utrecht",
+    "employmentType": "Fulltime",
+    "category": "Schadeherstel",
+    "salary": "€2600 - €3800",
+    "description": "Voor onze moderne schadewerkplaats zoeken wij een ervaren schadehersteller.\n\nWat we bieden:\n- Uitstekende arbeidsvoorwaarden\n- 27 vakantiedagen\n- Pensioenregeling\n- Professionele werkomgeving\n\nWat we vragen:\n- Afgeronde opleiding schadehersteller\n- Ervaring met diverse reparatietechnieken\n- Nauwkeurig en zelfstandig kunnen werken",
+    "contactEmail": "werk@schadeservice.nl",
+    "publishedAt": "2025-01-18"
+  },
+  {
+    "id": "4",
+    "title": "Aftersales Medewerker",
+    "company": "Dealer Group Eindhoven",
+    "location": "Eindhoven",
+    "province": "Noord-Brabant",
+    "employmentType": "Fulltime",
+    "category": "Aftersales",
+    "salary": "€2400 - €3200",
+    "description": "Voor onze aftersales afdeling zijn wij op zoek naar een enthousiaste medewerker.\n\nWat we bieden:\n- Afwisselende functie\n- Goede secundaire arbeitsvoorwaarden\n- Opleidingsmogelijkheden\n- Prettige werksfeer\n\nWat we vragen:\n- Ervaring in klantenservice\n- Technische affiniteit\n- Planningsvaardigheden",
+    "contactEmail": "jobs@dealergroup.nl",
+    "publishedAt": "2025-01-22"
+  },
+  {
+    "id": "5",
+    "title": "Werkplaatschef",
+    "company": "Auto Service Groningen",
+    "location": "Groningen",
+    "province": "Groningen",
+    "employmentType": "Fulltime",
+    "category": "Werkplaats",
+    "salary": "€3500 - €4500",
+    "description": "Leidinggeven is jouw passie? Wij zoeken een werkplaatschef voor ons team.\n\nWat we bieden:\n- Leidinggevende positie\n- Marktconform salaris\n- Bonus regeling\n- Auto van de zaak\n\nWat we vragen:\n- Technische achtergrond (monteur)\n- Leidinggevende ervaring\n- Planningsvaardigheden\n- Goede communicatieve vaardigheden",
+    "contactEmail": "hr@autoservice-groningen.nl",
+    "publishedAt": "2025-01-10"
+  },
+  {
+    "id": "6",
+    "title": "APK Keurmeester",
+    "company": "Garage Den Haag",
+    "location": "Den Haag",
+    "province": "Zuid-Holland",
+    "employmentType": "Parttime",
+    "category": "Werkplaats",
+    "salary": "€2200 - €2800",
+    "description": "Voor onze drukke werkplaats zoeken wij een gecertificeerde APK keurmeester.\n\nWat we bieden:\n- Flexibele werktijden\n- Parttime (24-32 uur)\n- Goede werksfeer\n- Parkeervoorziening\n\nWat we vragen:\n- Geldige APK certificering\n- Minimaal 1 jaar ervaring\n- Zelfstandig kunnen werken",
+    "contactEmail": "info@garagedenhaag.nl",
+    "publishedAt": "2025-01-12"
+  }
+]
